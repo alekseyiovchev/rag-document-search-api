@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+alembic
+pydantic-settings
+python-multipart
+qdrant-client
+openai
+pypdf
+pytest
+httpx
